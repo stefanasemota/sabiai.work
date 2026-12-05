@@ -10,11 +10,13 @@ describe('ProjectsRepository (Shift-Left Boundary)', () => {
 
   it('filters active projects with live URLs', () => {
     const active = ProjectsRepository.getActiveProjects();
-    assert.equal(active.length, 7, 'Should have 7 active projects');
+    assert.equal(active.length, 8, 'Should have 8 active projects');
     for (const proj of active) {
       assert.equal(proj.active, true);
       assert.ok(proj.url?.startsWith('https://'), `Active project ${proj.id} must have an https URL`);
     }
+    const refine = active.find((p) => p.id === 'refine');
+    assert.equal(refine?.url, 'https://studio--prompt-polish-pv3vc.us-central1.hosted.app/library');
   });
 
   it('groups projects accurately across all 3 ecosystem pods', () => {

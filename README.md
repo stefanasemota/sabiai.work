@@ -14,7 +14,7 @@ Welcome to the Sabi Ecosystem, a curated launchpad for projects that blend niche
 
 This launchpad currently features applications across three main pods:
 
-*   **Logic & Productivity:** Tools designed for professional enhancement and AI engineering governance, including **[vibe-coding-guardrail](https://github.com/stefanasemota/vibe-coding-guardrail)** (our open-source AI coding guardrail library & plugin), `Refine` for prompt engineering, `Facilitator` for agile coaching, and `Retro-Lite` for lean team retrospectives.
+*   **Logic & Productivity:** Tools designed for professional enhancement and AI engineering governance, including **[vibe-coding-guardrail](https://github.com/stefanasemota/vibe-coding-guardrail)** (our open-source AI coding guardrail library & plugin), **[Refine](https://studio--prompt-polish-pv3vc.us-central1.hosted.app/library)** for prompt engineering, `Facilitator` for agile coaching, and `Retro-Lite` for lean team retrospectives.
 *   **Culture & Context:** Applications that digitize and share cultural identity, such as `NaijaSpeak` for Nigerian Pidgin translation, `Mile 2 Radio` for live Afrobeat streaming, and `Our Mumu Don Do` for Nigerian heritage & education.
 *   **Community & Wellness:** Projects focused on lifestyle and community engagement, including `Aqualog` for coldwater swimmers, `Kids Cup Helpers` for volunteer management, and `G-Kicker Coach` for youth football coaching.
 
