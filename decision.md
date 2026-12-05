@@ -4,7 +4,15 @@ Reverse-chronological ledger of architectural decisions, governance milestones, 
 
 ---
 
-## [01.11.2026] Grunge Design Single-Page Redesign Architecture (`feat/grunge-redesign`)
+### [05.12.2026] - Activate Refine AI Live Link (`feat/refine-ai-link`)
+- **Origin:** Human Request (`vibe-coder` Stage 1–3)
+- **Context:** The Refine AI prompt-engineering application is now live at `https://studio--prompt-polish-pv3vc.us-central1.hosted.app/library`, while its catalog entry in `ProjectsRepository` was still marked inactive without a URL.
+- **Decision:** Activated the `refine` project in `src/repositories/projects.ts` (`active: true`, `url: 'https://studio--prompt-polish-pv3vc.us-central1.hosted.app/library'`, preserving `domain: 'refine.sabiai.work'`), updated unit tests in `src/repositories/projects.test.ts`, and synced `README.md`.
+- **Impact:** `src/repositories/projects.ts`, `src/repositories/projects.test.ts`, `README.md`. Both the Launchpad UI card (`src/app/page.tsx`) and Schema.org JSON-LD (`src/app/layout.tsx`) automatically surface the live link via `ProjectsRepository`.
+
+---
+
+### [01.11.2026] - Grunge Design Single-Page Redesign Architecture (`feat/grunge-redesign`)
 - **Origin:** Human Request / Phase 4 Architecture Gate (`vibe-coder`)
 - **Context:** Redesigning the Sabi Ecosystem Launchpad single-page experience using the 1990s Ray Gun / David Carson **Grunge Design** visual system (`#1a1815` bg, `#24211c` surface, `#c1391f` primary crimson, `#d9b23c` mustard accent, `#ece6d8` distressed paper text, `Oswald` display & `Courier New`/`Special Elite` mono typography, fractal noise grain overlay, and torn-paper `clip-path`), while adding a dedicated Developer Profile (`https://github.com/stefanasemota`) and an M2R-analogous multi-column footer (without release notes).
 - **Decision:** Adopted **Approach C (Pragmatic Balance)**:
@@ -15,7 +23,7 @@ Reverse-chronological ledger of architectural decisions, governance milestones, 
 
 ---
 
-## [01.11.2026] Latest AOS Audit Migration & `vibe-coding-guardrail` Showcase (`chore/aos-project-audit`)
+### [01.11.2026] - Latest AOS Audit Migration & `vibe-coding-guardrail` Showcase (`chore/aos-project-audit`)
 - **Origin:** `aos-audit-project` Compliance Audit & Ecosystem Expansion
 - **Context:** Audited the repository against the latest `aos-audit-project` Architectural Summary, which requires the 5-Badge Header Row in `README.md`, reverse-chronological `[DD.MM.YYYY]` dates in `decision.md` and `aos-audit.md`, `ai-rules.json` governance metadata, and showcasing the public library & plugin **[vibe-coding-guardrail](https://github.com/stefanasemota/vibe-coding-guardrail)**.
 - **Decision:**
@@ -28,7 +36,7 @@ Reverse-chronological ledger of architectural decisions, governance milestones, 
 
 ---
 
-## [31.10.2026] Shift-Left UI Wiring & Repository Cleanliness (`refactor/repository-wiring`)
+### [31.10.2026] - Shift-Left UI Wiring & Repository Cleanliness (`refactor/repository-wiring`)
 - **Origin:** Follow-up `aos-audit-project` Deep Inspection
 - **Context:** While `ProjectsRepository` existed in `src/repositories/projects.ts`, `src/app/page.tsx` and the JSON-LD `ItemList` in `src/app/layout.tsx` still contained inline hardcoded project lists, and the repository root held two legacy stray files (`static-home.html` and `.modified`).
 - **Decision:**
@@ -39,7 +47,7 @@ Reverse-chronological ledger of architectural decisions, governance milestones, 
 
 ---
 
-## [31.10.2026] AOS Vibe-Coding Guardrail Compliance Audit (`aos-audit-project`)
+### [31.10.2026] - AOS Vibe-Coding Guardrail Compliance Audit (`aos-audit-project`)
 - **Origin:** `aos-audit-project` Audit Execution
 - **Context:** Audited repository structure against the `vibe-coder` Architectural Summary expectations (Core Documentation, `package.json` schema, Git & Governance hygiene, Shift-Left Repository pattern, and unit test separation).
 - **Decision:** Applied all recommended compliance optimizations on branch `chore/aos-audit-compliance`:
@@ -52,7 +60,7 @@ Reverse-chronological ledger of architectural decisions, governance milestones, 
 
 ---
 
-## [09.10.2026] AI Search Crawler SEO & Ecosystem Pod Expansion
+### [09.10.2026] - AI Search Crawler SEO & Ecosystem Pod Expansion
 - **Origin:** User Request / Launchpad Ecosystem Update
 - **Context:** New Sabi AI ecosystem applications (`Mile 2 Radio` and `Our Mumu Don Do`) went live and needed visibility on the central launchpad as well as discoverability by AI search crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`).
 - **Decision:** Activated both apps under the **Culture & Context** pod in `src/app/page.tsx`, added dynamic `src/app/robots.ts` and `src/app/sitemap.ts`, and embedded Schema.org JSON-LD (`WebSite` and `ItemList`) in `src/app/layout.tsx`.
