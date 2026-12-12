@@ -4,6 +4,17 @@ Reverse-chronological ledger of architectural decisions, governance milestones, 
 
 ---
 
+### [12.12.2026] - Public SSR Privacy Policy & Terms of Service (`feat/oauth-legal-pages`)
+- **Origin:** Human Request (`aos-vibecode`)
+- **Context:** Apps across the `sabiai.work` ecosystem (`*.sabiai.work`, including Mile 2 Radio, `coach.g-kicker.sabiai.work`, and NaijaSpeak) require publicly accessible, server-rendered `/privacy` and `/terms` pages on the root domain to pass Google Cloud OAuth Brand Verification without JavaScript or authentication redirects.
+- **Decision:**
+  1. Created `src/repositories/legal.ts` and `src/repositories/legal.test.ts` (Shift-Left Repository pattern) holding the Privacy Policy and Terms of Service content covering Google Sign-In, Firebase Authentication/Firestore, BYOK AI keys, acceptable use, and account deletion via `stephan.asemota@gmail.com`.
+  2. Built a shared server-rendered Grunge-styled component (`src/components/LegalDocumentView.tsx`) and static/SSR App Router routes at `src/app/privacy/page.tsx` and `src/app/terms/page.tsx`.
+  3. Linked `/privacy` and `/terms` directly from the homepage footer (`src/app/page.tsx`) and registered both routes in `src/app/sitemap.ts`. Confirmed no auth middleware or redirects block either route.
+- **Impact:** `src/repositories/legal.ts`, `src/repositories/legal.test.ts`, `src/components/LegalDocumentView.tsx`, `src/app/privacy/page.tsx`, `src/app/terms/page.tsx`, `src/app/page.tsx`, `src/app/sitemap.ts`.
+
+---
+
 ### [05.12.2026] - Activate Refine AI Live Link (`feat/refine-ai-link`)
 - **Origin:** Human Request (`vibe-coder` Stage 1–3)
 - **Context:** The Refine AI prompt-engineering application is now live at `https://studio--prompt-polish-pv3vc.us-central1.hosted.app/library`, while its catalog entry in `ProjectsRepository` was still marked inactive without a URL.

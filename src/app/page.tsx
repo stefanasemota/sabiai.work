@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import {
   MessageCircle,
   Filter,
@@ -403,14 +404,20 @@ export default function Home() {
                   </a>
                 </li>
                 <li>
-                  <a
-                    href="https://asemota.ch/"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <Link
+                    href="/privacy"
                     className="hover:text-[#d9b23c] transition-colors"
                   >
-                    Privacy Policy &amp; Terms of Use
-                  </a>
+                    Privacy Policy
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/terms"
+                    className="hover:text-[#d9b23c] transition-colors"
+                  >
+                    Terms of Service
+                  </Link>
                 </li>
                 <li>
                   <a
